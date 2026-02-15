@@ -1,0 +1,130 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling with gradient inspired by index.html banner */
+body {
+    font-family: 'verdana', sans-serif; /* Consistent with index.html */
+    background: linear-gradient(135deg, #4A8BDF 0%, #3b5999 100%); /* Blue gradient matching banner */
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Fade-in animation for smooth load */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Container with subtle shadow and rounded corners, inspired by index.html boxes */
+.container {
+    max-width: 600px;
+    width: 100%;
+    background-color: #f0f0f0; /* Matching box background in index.html */
+    padding: 50px;
+    border-radius: 10px; /* Consistent with index.html boxes */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1), 0 1px 8px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15), 0 1px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Profile photo with hover effect, similar to index.html images */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 100px; /* Matching banner image style */
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 6px solid white; /* Matching banner image border */
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+    border-color: #3b5999; /* Hover color matching index.html */
+}
+
+/* Name styling */
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #4d4d4d; /* Matching text color in index.html sections */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Description styling */
+p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    color: #4d4d4d; /* Consistent with index.html */
+    max-width: 500px;
+    line-height: 1.7;
+}
+
+/* Button with style inspired by index.html banner button */
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #4A8BDF; /* Matching banner button color */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px; /* Matching banner button */
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(74, 139, 223, 0.3);
+}
+
+.button:hover {
+    background-color: #3b5999; /* Matching hover in index.html */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(74, 139, 223, 0.4);
+    border: 1px solid white; /* Matching banner button hover */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    p {
+        font-size: 1rem;
+    }
+    
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .button {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+}
